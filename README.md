@@ -61,11 +61,8 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
+<img width="1086" height="596" alt="WhatsApp Image 2026-12-04 at 10 35 42 PM" src="https://github.com/user-attachments/assets/6d4ce111-b239-4188-b6b8-94ecc0f2e14f" />
 
-<img width="1536" height="689" alt="image" src="https://github.com/user-attachments/assets/fbe86c2d-7705-467f-ad85-7ef489c3a24f" />
-
-
-<img width="1376" height="659" alt="image" src="https://github.com/user-attachments/assets/faf66754-d641-482b-9dd5-281bced455d2" />
 
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
@@ -97,27 +94,27 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |0.16 |115 |
+| 2 |0.18 |120 |
+| 3 |0.20 |126 |
+| 4 |0.21 |129 |
+| 5 |0.23 |133 |
+| 6 |0.24 |135 |
+| 7 |0.28 |138 |
+| 8 |0.30 |142 |
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |1.2 |220 |
+| 2 |2.8 |212 |
+| 3 |3.2 |208 |
+| 4 |3.6 |205 |
+| 5 |12.7 |176 |
+| 6 |7 |195 |
+| 7 |8.1|189 |
+
 
 ## FORMULA
 
